@@ -27,6 +27,7 @@ Im just a guy who loves raccoons (in case it wasnt obvious🦝). In my free time
 
 ---
 
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/R3vii/R3vii/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/R3vii/R3vii/output/github-contribution-grid-snake.svg">
