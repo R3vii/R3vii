@@ -24,7 +24,7 @@ Im just a guy who loves raccoons (in case it wasnt obvious🦝). In my free time
   <img src="https://raw.githubusercontent.com/R3vii/R3vii/main/profile-summary-card-output/tokyonight/3-stats.svg" width="49%" alt="Stats" />
 </p>
 
-
+<img alt="R3vii's github stats" src="https://pixel-profile.vercel.app/api/github-stats?username=R3vii&include_all_commits=true&theme=fuji&color=%23000000ff&avatar_border=true&dithering=true" />
 ---
 
 
